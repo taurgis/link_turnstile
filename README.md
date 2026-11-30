@@ -2,6 +2,7 @@
 [![CI](https://github.com/taurgis/link_turnstile/actions/workflows/build-test.yml/badge.svg)](https://github.com/taurgis/link_turnstile/actions/workflows/build-test.yml)
 [![codecov](https://codecov.io/gh/taurgis/link_turnstile/branch/main/graph/badge.svg?token=K6P22BDFT8)](https://codecov.io/gh/taurgis/link_turnstile)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/taurgis)
 
 This is the repository for the link_turnstile plugin. 
 
@@ -83,3 +84,9 @@ Use the provided NPM scripts to compile and upload changes to your sandbox.
 ## Watching for changes and uploading
 
 `npm run watch` - Watches everything and recompiles (if necessary) and uploads to the sandbox. Requires a valid dw.json file at the root that is configured for the sandbox to upload.
+
+# Support
+
+If this plugin is useful to you, you can buy me a coffee.
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/taurgis)
